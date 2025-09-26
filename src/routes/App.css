@@ -1,0 +1,37 @@
+.parent{
+  display: flex;
+}
+.wrapper{
+  width: 100%;
+}
+.title{
+  display: flex;
+  justify-content: space-between;
+
+}
+.post{
+  margin: 25px;
+  padding: 20px;
+}
+.tags{
+  margin-top: 5px;
+   display: flex;
+   gap: 2rem;
+}
+.form{
+  margin-left: 20px;
+}
+.postbox{
+  margin-left: 5rem;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+.welcome{
+  margin-left: 18rem;
+  width: 100%;
+}
+.spinner{
+  margin-left: 32rem;
+}
